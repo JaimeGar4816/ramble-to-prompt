@@ -1,10 +1,10 @@
 {
-  "name": "prompt-fixer",
-  "description": "Prompt Fixer: say it messy, get a clear prompt.",
+  "name": "ramble-to-prompt",
+  "description": "Ramble to Prompt: you ramble, your AI gets a clear prompt.",
   "owner": { "name": "JaimeGar4816" },
   "plugins": [
     {
-      "name": "prompt-fixer",
+      "name": "ramble-to-prompt",
       "source": "./",
       "description": "Turns rambling dictated speech into a clear, detailed prompt that says exactly what you want."
     }

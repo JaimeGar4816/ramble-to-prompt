@@ -1,5 +1,5 @@
 {
-  "name": "prompt-fixer",
+  "name": "ramble-to-prompt",
   "version": "0.1.0",
   "description": "Turns rambling dictated speech into a clear, detailed prompt that says exactly what you want.",
   "author": { "name": "JaimeGar4816" },
