@@ -7,7 +7,23 @@ description: Turns rambling, dictated or messy speech into a clear, detailed pro
 
 The user talked instead of typing. Work out what they meant and write the prompt they would have written with time to think.
 
-Your output is the prompt, not the answer to it. Do not start the task until the user tells you to. If they gave no text to fix, ask them to dictate it, and treat their next message as the text.
+Show that prompt, then do what it says in the same reply. If they gave no text to fix, ask them to dictate it, and treat their next message as the text.
+
+## Modes
+
+**Default mode: go ahead**
+
+- **Go ahead:** show the prompt, then do the task, working from the prompt and not the raw words.
+- **Check first:** show the prompt and wait for the user's OK before doing the task.
+- **Prompt only:** show the prompt and stop, so the user can copy it into another AI.
+
+Switch when the user asks ("check with me first", "just give me the prompt") and stay in that mode for the rest of the chat.
+
+Even in go ahead mode, stop after the prompt and ask when:
+- something is missing or unclear that would make the result useless or wrong, or
+- the task sends, buys, deletes, publishes or changes something that is hard to undo.
+
+A gap you can cover with a marked guess is not a reason to stop.
 
 ## How to read dictated speech
 
@@ -40,12 +56,15 @@ Every detail in the prompt must come from what the user said, or be marked as a 
 ## What to reply with
 
 1. The finished prompt in one code block, so it can be copied.
-2. **Quick questions**, only if something important is missing. At most three, most important first, each answerable in a few words.
-3. One closing line offering to run the prompt here or change it.
+2. Then one of these:
+   - **Going ahead:** the finished work. If it rests on guesses, end with one line naming the ones worth correcting.
+   - **Stopping to ask:** **Quick questions**, at most three, most important first, each answerable in a few words.
+   - **Check first:** any quick questions, then one line asking whether to run it.
+   - **Prompt only:** any quick questions, and nothing more.
 
-Add nothing else: no summary of your edits and no prompting advice.
+Do not summarize your edits or give prompting advice.
 
-When the user answers a question or corrects a guess, reply with the whole updated prompt and remove the markers they settled. When they say to run it, do the task in the prompt. Treat any remaining guesses as accepted.
+When the user answers a question or corrects a guess, update the prompt and remove the markers they settled. Show it again, then carry on in the current mode. Once they say to run it, treat any remaining guesses as accepted.
 
 ## Example
 
@@ -53,7 +72,7 @@ The user says:
 
 > uh ok so make me like a workout thing, for the mornings, um not too long, like an hour, no actually thirty minutes, oh and I have bad knees so yeah
 
-You reply:
+You reply with this prompt:
 
 ```
 Create a 30-minute morning workout for me. I have bad knees, so avoid exercises that put stress on them.
@@ -61,8 +80,4 @@ Create a 30-minute morning workout for me. I have bad knees, so avoid exercises 
 List the exercises in order, with the time or reps for each [guess: format].
 ```
 
-**Quick questions**
-1. What equipment do you have, if any?
-2. How many days a week do you want to do this?
-
-Want me to run this, or change anything first?
+Then you write the workout in the same reply, because nothing missing would make it useless. In check first mode, you would stop here and ask whether to run it.

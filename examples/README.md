@@ -1,6 +1,6 @@
 # Examples
 
-These were written by hand to show the behavior the skill aims for. Your AI's wording will differ.
+These were written by hand to show the behavior the skill aims for. Your AI's wording will differ. Only the prompt and any questions are shown; in the default mode the AI goes on to do the work unless it has to stop and ask.
 
 ## A correction, and a detail to leave out
 

@@ -14,9 +14,9 @@ SKILL = ROOT / "skills/fix-prompt/SKILL.md"
 text = SKILL.read_text(encoding="utf-8")
 body = text.split("---\n", 2)[2].lstrip()
 prompt = (
-    "Follow these instructions for the rest of this chat. Every message I send "
-    "is dictated speech to turn into a prompt, unless I am answering your "
-    "questions or telling you to run or change the prompt. Reply \"Ready\" and "
+    "Follow these instructions for the rest of this chat. Treat each "
+    "new request I send as dictated speech to fix. Treat answers, corrections "
+    "and follow-ups as part of the request we are already on. Reply \"Ready\" and "
     "wait for my first message.\n\n" + body
 ).encode("utf-8")
 

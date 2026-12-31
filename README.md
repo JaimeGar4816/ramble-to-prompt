@@ -2,7 +2,7 @@
 
 Say it messy. Get a clear prompt.
 
-Prompt Fixer is a skill for Claude, ChatGPT, Gemini and other AIs. Turn on your AI's dictation, ramble, and it writes the prompt you meant. It keeps your final answer when you change your mind, marks anything it guessed, and asks about what's missing.
+Prompt Fixer is a skill for Claude, ChatGPT, Gemini and other AIs. Turn on your AI's dictation, ramble, and press send. It replies with the prompt you meant, then does the work from that prompt. It keeps your final answer when you change your mind, marks anything it guessed, and stops to ask only when something important is missing.
 
 **You say:**
 > uh ok so make me like a workout thing, for the mornings, um not too long, like an hour, no actually thirty minutes, oh and I have bad knees so yeah
@@ -13,9 +13,7 @@ Create a 30-minute morning workout for me. I have bad knees, so avoid exercises 
 
 List the exercises in order, with the time or reps for each [guess: format].
 ```
-> **Quick questions**
-> 1. What equipment do you have, if any?
-> 2. How many days a week do you want to do this?
+Then it writes the workout in the same reply.
 
 [More examples](examples/README.md)
 
@@ -76,7 +74,17 @@ Say "fix this prompt", then keep talking. You can also pick the skill by name:
 | ChatGPT | `@`, then choose `fix-prompt` |
 | Codex | `$fix-prompt` |
 
-You get the prompt to copy. Answer its questions to improve it, or say "run it" to use it right there.
+Your raw message stays in the chat. The clean prompt appears in the reply, because a skill can't change your message before it sends.
+
+### Choose what happens next
+
+| Mode | What it does | Say |
+| --- | --- | --- |
+| Go ahead (default) | Shows the prompt and does the work | "go ahead" |
+| Check first | Shows the prompt and waits for your OK | "check with me first" |
+| Prompt only | Shows the prompt for you to copy | "just give me the prompt" |
+
+To change the default for good, edit the `Default mode` line in [SKILL.md](skills/fix-prompt/SKILL.md) and install your copy.
 
 ## Change it
 
