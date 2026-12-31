@@ -1,0 +1,87 @@
+# Prompt Fixer
+
+Say it messy. Get a clear prompt.
+
+Prompt Fixer is a skill for Claude, ChatGPT, Gemini and other AIs. Turn on your AI's dictation, ramble, and it writes the prompt you meant. It keeps your final answer when you change your mind, marks anything it guessed, and asks about what's missing.
+
+**You say:**
+> uh ok so make me like a workout thing, for the mornings, um not too long, like an hour, no actually thirty minutes, oh and I have bad knees so yeah
+
+**You get:**
+```
+Create a 30-minute morning workout for me. I have bad knees, so avoid exercises that put stress on them.
+
+List the exercises in order, with the time or reps for each [guess: format].
+```
+> **Quick questions**
+> 1. What equipment do you have, if any?
+> 2. How many days a week do you want to do this?
+
+[More examples](examples/README.md)
+
+## Install
+
+### Claude app
+
+1. Open **Plugins** in the sidebar (or **Customize**, then **Plugins**).
+2. Choose **Add marketplace** and paste `https://github.com/JaimeGar4816/prompt-fixer`
+3. Install **prompt-fixer**.
+
+If you don't see **Add marketplace**, download [fix-prompt.zip](fix-prompt.zip) and upload it as a skill. Code execution must be on in **Settings > Capabilities**.
+
+### Claude Code
+
+```
+claude plugin marketplace add JaimeGar4816/prompt-fixer
+claude plugin install prompt-fixer@prompt-fixer
+```
+
+### Gemini app
+
+1. Download [SKILL.md](skills/fix-prompt/SKILL.md).
+2. Go to **Customize**, then **Skills**, then **Create**, then **Upload**, and pick the file.
+
+### Gemini CLI
+
+```
+gemini skills install https://github.com/JaimeGar4816/prompt-fixer --path skills/fix-prompt
+```
+
+### ChatGPT
+
+On Business, Enterprise, Healthcare and Edu plans, download [fix-prompt.zip](fix-prompt.zip), then go to **Plugins**, **Skills**, **Add**, **Upload from your computer**. On other plans, use the copy and paste option below.
+
+### Codex, Cursor and other coding agents
+
+```
+npx skills add JaimeGar4816/prompt-fixer
+```
+
+### Any other AI
+
+Copy everything in [PROMPT.md](PROMPT.md) and send it as the first message of a chat. If your AI can open links, you can send this instead:
+
+```
+Read https://raw.githubusercontent.com/JaimeGar4816/prompt-fixer/main/PROMPT.md and follow it for this chat.
+```
+
+## Use it
+
+Say "fix this prompt", then keep talking. You can also pick the skill by name:
+
+| Where | Type |
+| --- | --- |
+| Claude Code | `/prompt-fixer:fix-prompt` |
+| Gemini app | `/`, then choose `fix-prompt` |
+| ChatGPT | `@`, then choose `fix-prompt` |
+| Codex | `$fix-prompt` |
+
+You get the prompt to copy. Answer its questions to improve it, or say "run it" to use it right there.
+
+## Change it
+
+Edit [skills/fix-prompt/SKILL.md](skills/fix-prompt/SKILL.md), then run `python3 scripts/build.py` to update `PROMPT.md` and `fix-prompt.zip`.
+
+## License
+
+[MIT](LICENSE)

@@ -1,0 +1,12 @@
+{
+  "name": "prompt-fixer",
+  "description": "Prompt Fixer: say it messy, get a clear prompt.",
+  "owner": { "name": "JaimeGar4816" },
+  "plugins": [
+    {
+      "name": "prompt-fixer",
+      "source": "./",
+      "description": "Turns rambling dictated speech into a clear, detailed prompt that says exactly what you want."
+    }
+  ]
+}
