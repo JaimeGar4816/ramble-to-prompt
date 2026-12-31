@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Rebuild PROMPT.md and fix-prompt.zip from skills/fix-prompt/SKILL.md.
+"""Rebuild PROMPT.md and ramble-to-prompt.zip from skills/ramble-to-prompt/SKILL.md.
 
 Run with --check to report whether they are up to date without writing.
 """
@@ -9,7 +9,7 @@ import zipfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-SKILL = ROOT / "skills/fix-prompt/SKILL.md"
+SKILL = ROOT / "skills/ramble-to-prompt/SKILL.md"
 
 text = SKILL.read_text(encoding="utf-8")
 body = text.split("---\n", 2)[2].lstrip()
@@ -23,11 +23,11 @@ prompt = (
 buf = io.BytesIO()
 with zipfile.ZipFile(buf, "w", zipfile.ZIP_STORED) as z:
     # A fixed date keeps the zip identical between builds.
-    info = zipfile.ZipInfo("fix-prompt/SKILL.md", (2026, 1, 1, 0, 0, 0))
+    info = zipfile.ZipInfo("ramble-to-prompt/SKILL.md", (2026, 1, 1, 0, 0, 0))
     info.external_attr = 0o644 << 16
     z.writestr(info, text.encode("utf-8"))
 
-outputs = {"PROMPT.md": prompt, "fix-prompt.zip": buf.getvalue()}
+outputs = {"PROMPT.md": prompt, "ramble-to-prompt.zip": buf.getvalue()}
 if "--check" in sys.argv:
     stale = [n for n, d in outputs.items()
              if not (ROOT / n).exists() or (ROOT / n).read_bytes() != d]

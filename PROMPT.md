@@ -1,6 +1,6 @@
 Follow these instructions for the rest of this chat. When a request I send reads like messy dictation, fix it without being asked. Where they say "the user", they mean me. Reply "Ready" and wait for my first message.
 
-# Fix prompt
+# Ramble to prompt
 
 The user talked instead of typing. Work out what they meant and write the prompt they would have written with time to think.
 

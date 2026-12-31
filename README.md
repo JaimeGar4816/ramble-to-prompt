@@ -25,7 +25,7 @@ Then it writes the workout in the same reply.
 2. Choose **Add marketplace** and paste `https://github.com/JaimeGar4816/ramble-to-prompt`
 3. Install **ramble-to-prompt**.
 
-If you don't see **Add marketplace**, download [fix-prompt.zip](fix-prompt.zip) and upload it as a skill. Code execution must be on in **Settings > Capabilities**.
+If you don't see **Add marketplace**, download [ramble-to-prompt.zip](ramble-to-prompt.zip) and upload it as a skill. Code execution must be on in **Settings > Capabilities**.
 
 ### Claude Code
 
@@ -36,18 +36,18 @@ claude plugin install ramble-to-prompt@ramble-to-prompt
 
 ### Gemini app
 
-1. Download [SKILL.md](skills/fix-prompt/SKILL.md).
+1. Download [SKILL.md](skills/ramble-to-prompt/SKILL.md).
 2. Go to **Customize**, then **Skills**, then **Create**, then **Upload**, and pick the file.
 
 ### Gemini CLI
 
 ```
-gemini skills install https://github.com/JaimeGar4816/ramble-to-prompt --path skills/fix-prompt
+gemini skills install https://github.com/JaimeGar4816/ramble-to-prompt --path skills/ramble-to-prompt
 ```
 
 ### ChatGPT
 
-On Business, Enterprise, Healthcare and Edu plans, download [fix-prompt.zip](fix-prompt.zip), then go to **Plugins**, **Skills**, **Add**, **Upload from your computer**. On other plans, use the copy and paste option below.
+On Business, Enterprise, Healthcare and Edu plans, download [ramble-to-prompt.zip](ramble-to-prompt.zip), then go to **Plugins**, **Skills**, **Add**, **Upload from your computer**. On other plans, use the copy and paste option below.
 
 ### Codex, Cursor and other coding agents
 
@@ -72,10 +72,10 @@ Just talk. When your message sounds like messy dictation, the skill is meant to 
 
 | Where | Type |
 | --- | --- |
-| Claude Code | `/ramble-to-prompt:fix-prompt` |
-| Gemini app | `/`, then choose `fix-prompt` |
-| ChatGPT | `@`, then choose `fix-prompt` |
-| Codex | `$fix-prompt` |
+| Claude Code | `/ramble-to-prompt:ramble-to-prompt` |
+| Gemini app | `/`, then choose `ramble-to-prompt` |
+| ChatGPT | `@`, then choose `ramble-to-prompt` |
+| Codex | `$ramble-to-prompt` |
 
 Your raw message stays in the chat. The clean prompt appears in the reply, because a skill can't change your message before it sends.
 
@@ -84,7 +84,7 @@ Your raw message stays in the chat. The clean prompt appears in the reply, becau
 Your AI decides when to use a skill, so it can miss a ramble. To make it more reliable, add this line to the personal or custom instructions in your AI's settings:
 
 ```
-When my message sounds like rambling dictation, or I say "fix this prompt", always read the fix-prompt skill before you answer, even if the request looks easy.
+When my message sounds like rambling dictation, or I say "fix this prompt", always read the ramble-to-prompt skill before you answer, even if the request looks easy.
 ```
 
 ### Choose what happens next
@@ -95,11 +95,11 @@ When my message sounds like rambling dictation, or I say "fix this prompt", alwa
 | Check first | Shows the prompt and waits for your OK | "check with me first" |
 | Prompt only | Shows the prompt for you to copy | "just give me the prompt" |
 
-To change the default for good, edit the `Default mode` line in [SKILL.md](skills/fix-prompt/SKILL.md) and install your copy.
+To change the default for good, edit the `Default mode` line in [SKILL.md](skills/ramble-to-prompt/SKILL.md) and install your copy.
 
 ## Change it
 
-Edit [skills/fix-prompt/SKILL.md](skills/fix-prompt/SKILL.md), then run `python3 scripts/build.py` to update `PROMPT.md` and `fix-prompt.zip`.
+Edit [skills/ramble-to-prompt/SKILL.md](skills/ramble-to-prompt/SKILL.md), then run `python3 scripts/build.py` to update `PROMPT.md` and `ramble-to-prompt.zip`.
 
 ## License
 

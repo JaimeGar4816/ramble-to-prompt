@@ -1,9 +1,9 @@
 ---
-name: fix-prompt
+name: ramble-to-prompt
 description: Read this skill BEFORE replying whenever a message sounds dictated or rambling, or the user says "fix this prompt" or asks to clean up or improve a prompt. Signs of dictation are filler (um, uh, like, ok so), changes of mind (no wait, actually no), run-on sentences and misheard words. One clear sign in a long message is enough, and the user does not have to ask. Read it even when the request looks easy, such as an email or a plan, and even if you think you can clean it up yourself. The file sets the exact reply format, how to mark guesses and when to stop and ask, and replies written without it get these wrong. Example that needs it - "ok so um I need an email to my boss, I'm out Tuesday, no Wednesday, and uh keep it short". The reply starts with the fixed prompt in a code block, then does the task. Skip it only for messages that are short or already clear.
 ---
 
-# Fix prompt
+# Ramble to prompt
 
 The user talked instead of typing. Work out what they meant and write the prompt they would have written with time to think.
 
