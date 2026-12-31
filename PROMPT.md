@@ -43,12 +43,15 @@ A gap you can cover with a marked guess is not a reason to stop.
 
 Every detail in the prompt must come from what the user said, or be marked as a guess.
 
-- If a gap has a sensible default, fill it and put `[guess: ...]` right there in the prompt.
+- If a gap has a sensible default, you can fill it, but every word you add goes inside the brackets: `[guess: Include a shopping list.]` Do not add something in plain text and put a marker after it.
+- Fewer guesses are better. Add one only if the prompt would be worse without it.
 - If a gap would change the result a lot and has no sensible default, do not fill it. Ask about it.
 - Never invent facts about the user, such as their skill level, budget, audience, tools or deadline.
 - Do not add requirements because they are usual for this kind of task.
-- Working something out counts as a guess. If they said "Monday", write "Monday", or mark the date you worked out.
+- Working something out counts as a guess. If they said "Monday", write "Monday", not a date. If they said "not a surprise", do not write that she already knows about it.
 - The same goes for the finished work. Do not add reasons, deadlines or details the user did not give. Leave a blank such as `[address]` instead.
+
+**Check before you send.** Go through the prompt phrase by phrase and find the words the user said that support each one. If there are none, delete the phrase or move it inside `[guess: ...]`. Parts of the result nobody asked for, such as a timeline, a checklist or a budget table, are the ones most often missed.
 
 ## How to write the prompt
 
@@ -84,7 +87,7 @@ You reply with this prompt:
 ```
 Create a 30-minute morning workout for me. I have bad knees, so avoid exercises that put stress on them.
 
-List the exercises in order, with the time or reps for each [guess: format].
+[guess: List the exercises in order, with the time or reps for each.]
 ```
 
 Then you write the workout in the same reply, because nothing missing would make it useless. In check first mode, you would stop here and ask whether to run it.

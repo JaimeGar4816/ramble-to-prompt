@@ -11,7 +11,7 @@ Ramble to Prompt is a skill for Claude, ChatGPT, Gemini and other AIs. Turn on y
 ```
 Create a 30-minute morning workout for me. I have bad knees, so avoid exercises that put stress on them.
 
-List the exercises in order, with the time or reps for each [guess: format].
+[guess: List the exercises in order, with the time or reps for each.]
 ```
 Then it writes the workout in the same reply.
 
@@ -65,13 +65,16 @@ Read https://raw.githubusercontent.com/JaimeGar4816/ramble-to-prompt/main/PROMPT
 
 ## Use it
 
-Just talk. When your message sounds like messy dictation, the skill is meant to start by itself and stay on for the rest of the chat. Short, clear messages get a normal answer.
+**In Claude Code and Cowork**, just talk. The plugin reminds Claude to use the skill when your message sounds like messy dictation. Short, clear messages get a normal answer.
+
+**In regular chats**, type `/`, pick `ramble-to-prompt`, then dictate. Do it once per chat, and it is meant to stay on after that. You can also just talk, but the AI decides whether to use a skill and smaller models often skip it.
 
 - **To stop it**, say "stop fixing".
-- **To start it yourself**, say "fix this prompt" or pick it by name:
+- **To start it by name in other apps**, type:
 
 | Where | Type |
 | --- | --- |
+| Claude app | `/`, then choose `ramble-to-prompt` |
 | Claude Code | `/ramble-to-prompt:ramble-to-prompt` |
 | Gemini app | `/`, then choose `ramble-to-prompt` |
 | ChatGPT | `@`, then choose `ramble-to-prompt` |
@@ -79,9 +82,9 @@ Just talk. When your message sounds like messy dictation, the skill is meant to 
 
 Your raw message stays in the chat. The clean prompt appears in the reply, because a skill can't change your message before it sends.
 
-### If it doesn't start by itself
+### Optional: make it automatic in regular chats
 
-Your AI decides when to use a skill, so it can miss a ramble. To make it more reliable, add this line to the personal or custom instructions in your AI's settings:
+Add this line once to the personal or custom instructions in your AI's settings, and you can skip the `/` step:
 
 ```
 When my message sounds like rambling dictation, or I say "fix this prompt", always read the ramble-to-prompt skill before you answer, even if the request looks easy.
@@ -96,6 +99,10 @@ When my message sounds like rambling dictation, or I say "fix this prompt", alwa
 | Prompt only | Shows the prompt for you to copy | "just give me the prompt" |
 
 To change the default for good, edit the `Default mode` line in [SKILL.md](skills/ramble-to-prompt/SKILL.md) and install your copy.
+
+## What it runs
+
+In Claude Code and Cowork, the plugin runs one `echo` command when a session starts, to give Claude the reminder. You can read it in [hooks/hooks.json](hooks/hooks.json). It collects nothing and sends nothing.
 
 ## Change it
 

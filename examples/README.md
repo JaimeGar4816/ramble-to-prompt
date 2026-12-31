@@ -11,7 +11,7 @@ These were written by hand to show the behavior the skill aims for. Your AI's wo
 ```
 Write an email to my landlord asking him to fix my heater this week. It has been broken since Monday. I have called him twice, and he said he would come but didn't.
 
-Be firm that it has to be fixed this week, without sounding mean. Keep it short [guess: length].
+Be firm that it has to be fixed this week, without sounding mean. [guess: Keep it short.]
 ```
 
 The final day wins, and the sick child is gone because the speaker took it back.

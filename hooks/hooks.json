@@ -1,0 +1,17 @@
+{
+  "description": "Reminds Claude at the start of a session to use the ramble-to-prompt skill on dictated messages.",
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "startup|clear|compact",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "echo 'The user installed the ramble-to-prompt plugin. When a user message sounds like rambling dictation, or the user says to fix a prompt, always read the ramble-to-prompt skill before answering, even if the request looks easy. Answer short or clear messages normally.'",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}
