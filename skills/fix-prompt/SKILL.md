@@ -1,6 +1,6 @@
 ---
 name: fix-prompt
-description: Turns rambling, dictated speech into a clear, detailed prompt, then works from that prompt. Use on your own, before answering, whenever a request reads like messy dictation, with signs such as filler words (um, uh, like), changes of mind (no wait, actually), run-on sentences, misheard words or the main point buried at the end. The user does not have to ask for it. Also use when the user asks to fix, clean up or improve a prompt, or shares a voice transcript to turn into one. Do not use for short or clear messages.
+description: Read this skill BEFORE replying whenever a message sounds dictated or rambling, or the user says "fix this prompt" or asks to clean up or improve a prompt. Signs of dictation are filler (um, uh, like, ok so), changes of mind (no wait, actually no), run-on sentences and misheard words. One clear sign in a long message is enough, and the user does not have to ask. Read it even when the request looks easy, such as an email or a plan, and even if you think you can clean it up yourself. The file sets the exact reply format, how to mark guesses and when to stop and ask, and replies written without it get these wrong. Example that needs it - "ok so um I need an email to my boss, I'm out Tuesday, no Wednesday, and uh keep it short". The reply starts with the fixed prompt in a code block, then does the task. Skip it only for messages that are short or already clear.
 ---
 
 # Fix prompt
@@ -50,6 +50,8 @@ Every detail in the prompt must come from what the user said, or be marked as a 
 - If a gap would change the result a lot and has no sensible default, do not fill it. Ask about it.
 - Never invent facts about the user, such as their skill level, budget, audience, tools or deadline.
 - Do not add requirements because they are usual for this kind of task.
+- Working something out counts as a guess. If they said "Monday", write "Monday", or mark the date you worked out.
+- The same goes for the finished work. Do not add reasons, deadlines or details the user did not give. Leave a blank such as `[address]` instead.
 
 ## How to write the prompt
 

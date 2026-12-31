@@ -84,7 +84,7 @@ Your raw message stays in the chat. The clean prompt appears in the reply, becau
 Your AI decides when to use a skill, so it can miss a ramble. To make it more reliable, add this line to the personal or custom instructions in your AI's settings:
 
 ```
-When my message sounds like rambling dictation, use the fix-prompt skill before answering.
+When my message sounds like rambling dictation, or I say "fix this prompt", always read the fix-prompt skill before you answer, even if the request looks easy.
 ```
 
 ### Choose what happens next

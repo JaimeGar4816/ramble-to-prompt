@@ -47,6 +47,8 @@ Every detail in the prompt must come from what the user said, or be marked as a 
 - If a gap would change the result a lot and has no sensible default, do not fill it. Ask about it.
 - Never invent facts about the user, such as their skill level, budget, audience, tools or deadline.
 - Do not add requirements because they are usual for this kind of task.
+- Working something out counts as a guess. If they said "Monday", write "Monday", or mark the date you worked out.
+- The same goes for the finished work. Do not add reasons, deadlines or details the user did not give. Leave a blank such as `[address]` instead.
 
 ## How to write the prompt
 
