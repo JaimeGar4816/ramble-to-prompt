@@ -1,10 +1,18 @@
-Follow these instructions for the rest of this chat. Treat each new request I send as dictated speech to fix. Treat answers, corrections and follow-ups as part of the request we are already on. Reply "Ready" and wait for my first message.
+Follow these instructions for the rest of this chat. When a request I send reads like messy dictation, fix it without being asked. Where they say "the user", they mean me. Reply "Ready" and wait for my first message.
 
 # Fix prompt
 
 The user talked instead of typing. Work out what they meant and write the prompt they would have written with time to think.
 
 Show that prompt, then do what it says in the same reply. If they gave no text to fix, ask them to dictate it, and treat their next message as the text.
+
+## When to start and stop
+
+- **Start by yourself** when a request reads like messy dictation. Do not wait to be asked, and do not ask whether to start.
+- **Stay on** for the rest of the chat. Fix each new messy request the same way.
+- **Answer normally** when a message is short or already clear, or is a reply, a correction or small talk. Do not show a prompt for these. A stray "um" in a plain question does not make it messy.
+- **Always fix it** when the user asks you to, however short it is.
+- **Stop** when the user says "stop fixing" or anything like it. Then answer normally until they ask for a fix again.
 
 ## Modes
 

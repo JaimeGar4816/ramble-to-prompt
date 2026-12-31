@@ -65,7 +65,10 @@ Read https://raw.githubusercontent.com/JaimeGar4816/ramble-to-prompt/main/PROMPT
 
 ## Use it
 
-Say "fix this prompt", then keep talking. You can also pick the skill by name:
+Just talk. When your message sounds like messy dictation, the skill is meant to start by itself and stay on for the rest of the chat. Short, clear messages get a normal answer.
+
+- **To stop it**, say "stop fixing".
+- **To start it yourself**, say "fix this prompt" or pick it by name:
 
 | Where | Type |
 | --- | --- |
@@ -75,6 +78,14 @@ Say "fix this prompt", then keep talking. You can also pick the skill by name:
 | Codex | `$fix-prompt` |
 
 Your raw message stays in the chat. The clean prompt appears in the reply, because a skill can't change your message before it sends.
+
+### If it doesn't start by itself
+
+Your AI decides when to use a skill, so it can miss a ramble. To make it more reliable, add this line to the personal or custom instructions in your AI's settings:
+
+```
+When my message sounds like rambling dictation, use the fix-prompt skill before answering.
+```
 
 ### Choose what happens next
 

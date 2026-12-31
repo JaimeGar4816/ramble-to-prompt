@@ -42,6 +42,8 @@ Optional: a Spanish version.
 
 ## A small ask stays small
 
+A message this short normally gets a plain answer. This is what you get if you ask for a fix.
+
 **Said:**
 > hey uh can you like explain that thing with the interest, the compound one, but like simple
 
